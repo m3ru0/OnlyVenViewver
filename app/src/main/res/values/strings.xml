@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">OnlyHavenViewer</string>
+    <string name="channel_downloads_name">Descargas y compresión</string>
+    <string name="channel_downloads_desc">Progreso de descargas y optimización de video en segundo plano</string>
+    <string name="notif_download_title">Descargando archivo…</string>
+    <string name="notif_compress_title">Optimizando video (&lt;400 MB)…</string>
+    <string name="notif_download_done">Descarga completada</string>
+    <string name="notif_download_failed">Error en la descarga</string>
+</resources>
