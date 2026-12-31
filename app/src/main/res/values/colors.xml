@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="ohv_scarlet">#F5332C</color>
+    <color name="ohv_black">#000000</color>
+    <color name="ohv_creme">#CCC8B9</color>
+    <color name="ohv_surface_1">#101010</color>
+    <color name="ohv_surface_2">#191918</color>
+    <color name="ic_launcher_background">#000000</color>
+</resources>
