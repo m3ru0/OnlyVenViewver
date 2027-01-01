@@ -89,11 +89,18 @@ object VideoCompressor {
 
             val shortSide = minOf(probe.width, probe.height)
             val videoEffects: List<Effect> = if (shortSide > 1080) {
-                listOf(Presentation.createForShortSide(1080))
+                val targetW = ((((probe.width.toLong() * 1080L + shortSide / 2) / shortSide).toInt() / 2) * 2).coerceAtLeast(2)
+                val targetH = ((((probe.height.toLong() * 1080L + shortSide / 2) / shortSide).toInt() / 2) * 2).coerceAtLeast(2)
+                listOf(
+                    Presentation.createForWidthAndHeight(
+                        targetW,
+                        targetH,
+                        Presentation.LAYOUT_SCALE_TO_FIT
+                    )
+                )
             } else {
                 emptyList()
             }
-
             // Transformer exige invocación y consulta de progreso en el Main Looper
             withContext(Dispatchers.Main.immediate) {
                 coroutineScope {
